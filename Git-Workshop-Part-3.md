@@ -94,7 +94,7 @@ Please answer the following questions briefly by providing use cases.
 To further explore Git commands and concepts, such as creating and applying patches, you can refer to the following resources:
 
 **Official Git Documentation:**
-- Git Documentation provides comprehensive guides and references for all Git commands and features.
+- [Git Documentation](https://git-scm.com/docs) provides comprehensive guides and references for all Git commands and features.
 
 **Creating and Applying Patches:**
 - [Git Tools - Patches from the Pro Git book](https://git-scm.com/book/en/v2/Git-Tools-Patchwork) explains how to create and apply patches in Git.
